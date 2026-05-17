@@ -1,0 +1,2 @@
+# InfinnityRPG
+A Discord bot
